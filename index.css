@@ -1,0 +1,33 @@
+body {
+  font-family: "Times New Roman", Times, serif;
+  text-align: center;
+  background: white;
+}
+
+#gameBoard {
+  display: grid;
+  grid-template-columns: repeat(4, 100px);
+  gap: 10px;
+  justify-content: center;
+  margin: 20px auto;
+}
+
+.card {
+  background-color: lightblue;
+  color: transparent;
+  font-size: 2rem;
+  width: 100px;
+  height: 100px;
+  border-radius: 10px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  transition: background 0.3s, transform 0.3s;
+}
+
+.card.flipped {
+  background: white;
+  color: black;
+  transform: rotateY(180deg);
+}
